@@ -10,6 +10,8 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Arr;
 
+
+
 class UserController extends Controller
 {
     public function index(Request $request)
@@ -93,3 +95,9 @@ class UserController extends Controller
 
 
 }
+
+
+
+
+
+

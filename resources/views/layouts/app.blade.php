@@ -18,7 +18,7 @@
 <body>
 <div class="sidebar sidebar-light sidebar-fixed" id="sidebar">
     <div class="sidebar-brand d-none d-md-flex">
-        laraStarterAdmin
+       NAWAF ALSAMEAI
     </div>
     @include('layouts.navigation')
     <button class="sidebar-toggler" type="button" data-coreui-toggle="unfoldable"></button>
@@ -84,10 +84,10 @@
         </div>
     </div>
     <footer class="footer">
-        <div> <a href="#">laraStarterAdmin</a>  &copy; 2021
+        <div> <a href="#">NAWAF AL-SAMEAI</a>  &copy; 2025
         </div>
-        <div class="ms-auto">Powered by&nbsp;<a href="https://coreui.io/bootstrap/ui-components/">CoreUI UI
-                Components</a></div>
+        <div class="ms-auto">Powered by&nbsp;<a href="">NAWAF ALSAMEAI
+                </a></div>
     </footer>
 </div>
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>

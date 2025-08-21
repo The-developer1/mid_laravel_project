@@ -41,3 +41,32 @@ Route::middleware('auth')->group(function () {
     Route::post('clients_delete_ajax', [\App\Http\Controllers\ClientController::class, 'client_delete'])->name('clients.delete.ajax');
 
 });
+
+
+
+
+
+
+
+use App\Http\Controllers\TestController;
+
+Route::get('/send-test-email', [TestController::class, 'testSendEmail']);
+
+
+
+
+
+
+
+
+
+
+use App\Http\Controllers\PasswordResetController;
+
+// صفحة طلب الرمز
+Route::get('forgot-password', function(){ return view('forgot-password'); })->name('password.request');
+Route::post('forgot-password', [PasswordResetController::class, 'sendCode'])->name('password.sendCode');
+
+// صفحة إدخال الرمز وتغيير كلمة السر
+Route::get('reset-password', function(){ return view('reset-password'); })->name('password.reset');
+Route::post('reset-password', [PasswordResetController::class, 'verifyCode'])->name('password.verifyCode');
